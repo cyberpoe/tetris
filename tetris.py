@@ -3,7 +3,6 @@ import sys
 if sys.version_info[0] < 3:
     from Tkinter import * #Tk, Label, Frame, Button, StringVar, Entry
 else:
-    from tkinter import * #Tk, Label, Frame, Button, StringVar, Entry
     from tkinter import *
 import random
 from threading import *
@@ -377,8 +376,6 @@ class Gui(Tk):
         self.createBoard()
         self.createPreviewBoard()
 
-    def test(self):
-        pass
     def onClosing(self):
         self.destroy()
         sys.exit()
